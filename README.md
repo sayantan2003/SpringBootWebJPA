@@ -1,0 +1,1 @@
+This is a beginner level web project ,learning of SpringBoot Data JPA with MySql which allows user to register using name,email and password , login via email , password and Logout feature.
