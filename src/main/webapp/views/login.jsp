@@ -14,7 +14,7 @@
 	<form action="loginFormSubmit" method="post">
 		Email :<input type="email" name="email"><br><br>
 		Password :<input type="password" name="password"><br><br>
-		<input type="submit" value="Login"><br><br>
+		<input type="submit" value="Send OTP"><br><br>
 		If not registered....<a href="regPage">Click here</a>
 	</form>
 </body>
